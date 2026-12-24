@@ -2,10 +2,9 @@
 
 For many Koreans, tteokbokki is the snack after school — eaten standing at a small street stall, speared with a toothpick from a shared tray of glossy red sauce. It is cheap, fast, and fiercely debated: sweet or spicy, soupy or thick, rice cakes only or loaded with fish cakes and a boiled egg. The good news for US readers is that the ingredients now ship to your door, and the sauce ratio is simpler than it looks.
 
-
 *Spicy, glossy, chewy — and the hardest part in the US is not the cooking. It is finding the rice cakes. Here is the standard sauce ratio Korean home cooks converge on, plus exactly where to buy each ingredient in the US.*
 
-[Hero image: AI-generated tteokbokki photo-style image — label as AI-generated]
+![AI-generated image](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/hero-tteokbokki.webp)
 
 ## Quick verdict
 
@@ -48,18 +47,16 @@ Street-stall style versions push sugar and syrup higher; home versions pull back
 - 2 boiled eggs (optional)
 - Sesame seeds, to finish
 
-![Tteokbokki ingredients laid out](step-1.webp)
+![Tteokbokki ingredients laid out](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/step-1.webp)
 *AI-generated image*
 
 ## Where to buy each ingredient in the US (online first)
 
-Prices checked December 24, 2026; they vary by store and region. Links below are placeholders for affiliate links — see disclosure at the end.
-
 **Shelf-stable ingredients ship well — order online:**
-- **Gochujang** — Amazon (CJ Haechandle or Chung Jung One, 500 g tub) [affiliate link]. Also Walmart and H Mart. Note: squeeze-bottle "gochujang sauce" is pre-sweetened; halve the sugar.
-- **Gochugaru** — Amazon (Taekyung coarse flakes, 1 lb) [affiliate link]. Coarse flakes for tteokbokki; fine powder is for kimchi.
-- **Corn syrup (mulyeot)** — Amazon or H Mart online [affiliate link]. Substitute: honey or extra sugar.
-- **Dried anchovies and kelp** — Amazon [affiliate link]. Or skip and use water.
+- **Gochujang** — Amazon (CJ Haechandle or Chung Jung One, 500 g tub) . Also Walmart and H Mart. Note: squeeze-bottle "gochujang sauce" is pre-sweetened; halve the sugar.
+- **Gochugaru** — Amazon (Taekyung coarse flakes, 1 lb) . Coarse flakes for tteokbokki; fine powder is for kimchi.
+- **Corn syrup (mulyeot)** — Amazon or H Mart online . Substitute: honey or extra sugar.
+- **Dried anchovies and kelp** — Amazon . Or skip and use water.
 
 **Cold ingredients need cold delivery:**
 - **Cylinder rice cakes** — Weee! or H Mart online (1 lb bags listed around $2.49 at H Mart). Trader Joe's frozen sliced rice cakes (around $3.99) are the oval soup shape — thinner result, still workable.
@@ -69,27 +66,27 @@ Prices checked December 24, 2026; they vary by store and region. Links below are
 
 1. **Soak if needed.** Refrigerated or frozen rice cakes: soak in cold water 10–15 minutes, then drain. Fresh ones just need a rinse.
 
-![Anchovy and kelp stock simmering in a pot](step-2.webp)
+![Anchovy and kelp stock simmering in a pot](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/step-2.webp)
 *AI-generated image*
 
 2. **Build the sauce.** Bring stock to a simmer in a wide pan. Whisk in gochujang, gochugaru, sugar, soy sauce, and garlic until fully dissolved and deep red.
 
-![Red tteokbokki sauce paste mixed in a bowl](step-3.webp)
+![Red tteokbokki sauce paste mixed in a bowl](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/step-3.webp)
 *AI-generated image*
 
 3. **Add rice cakes.** Simmer over medium heat, stirring often so nothing sticks, 6–8 minutes. The sauce thickens as the rice cakes release starch.
 
-![Rice cakes simmering in red sauce](step-4.webp)
+![Rice cakes simmering in red sauce](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/step-4.webp)
 *AI-generated image*
 
 4. **Add fish cakes, scallions, eggs.** Cook 3–4 more minutes until the sauce is glossy and coats each piece. Stir in corn syrup at the end for shine.
 
-![Adding fish cakes and cabbage to the pan](step-5.webp)
+![Adding fish cakes and cabbage to the pan](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/step-5.webp)
 *AI-generated image*
 
 5. **Finish.** Taste: adjust sugar for sweetness, gochugaru for heat, a splash of stock if too thick. Top with sesame seeds and serve immediately — rice cakes firm up as they cool.
 
-![Finished tteokbokki garnished with scallions and sesame](step-6.webp)
+![Finished tteokbokki garnished with scallions and sesame](https://raw.githubusercontent.com/people21562271-create/triedinseoul-posts/main/posts/001-tteokbokki/step-6.webp)
 *AI-generated image*
 
 ## Common mistakes
