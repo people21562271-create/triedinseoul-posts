@@ -53,10 +53,10 @@ Street-stall style versions push sugar and syrup higher; home versions pull back
 ## Where to buy each ingredient in the US (online first)
 
 **Shelf-stable ingredients ship well — order online:**
-- **Gochujang** — Amazon (CJ Haechandle or Chung Jung One, 500 g tub) . Also Walmart and H Mart. Note: squeeze-bottle "gochujang sauce" is pre-sweetened; halve the sugar.
-- **Gochugaru** — Amazon (Taekyung coarse flakes, 1 lb) . Coarse flakes for tteokbokki; fine powder is for kimchi.
-- **Corn syrup (mulyeot)** — Amazon or H Mart online . Substitute: honey or extra sugar.
-- **Dried anchovies and kelp** — Amazon . Or skip and use water.
+- **Gochujang** — Amazon (CJ Haechandle or Chung Jung One, 500 g tub). Also Walmart and H Mart. Note: squeeze-bottle "gochujang sauce" is pre-sweetened; halve the sugar.
+- **Gochugaru** — Amazon (Taekyung coarse flakes, 1 lb). Coarse flakes for tteokbokki; fine powder is for kimchi.
+- **Corn syrup (mulyeot)** — Amazon or H Mart online. Substitute: honey or extra sugar.
+- **Dried anchovies and kelp** — Amazon. Or skip and use water.
 
 **Cold ingredients need cold delivery:**
 - **Cylinder rice cakes** — Weee! or H Mart online (1 lb bags listed around $2.49 at H Mart). Trader Joe's frozen sliced rice cakes (around $3.99) are the oval soup shape — thinner result, still workable.
@@ -112,6 +112,6 @@ Fried snacks (twigim), sundae (blood sausage), and boiled eggs are the classic s
 
 ## Sources and method
 
-This recipe synthesizes the common ratio across multiple Korean home recipes and cooking channels, rather than reproducing any single source. Ingredient availability and prices were checked against US retailer listings on December 24, 2026, and vary by location. This site is researched and written with AI assistance; recipes are based on standard published ratios, not kitchen testing. Corrections welcome via the contact page. Some links on this page are affiliate links: if you buy through them, the store may pay a small commission at no extra cost to you.
+This recipe synthesizes the common ratio across multiple Korean home recipes and cooking channels, rather than reproducing any single source. Ingredient availability and prices were checked against US retailer listings on December 24, 2026, and vary by location. This site is researched and written with AI assistance; recipes are based on standard published ratios, not kitchen testing. Corrections welcome via the contact page.
 
 *Last updated: December 24, 2026*
